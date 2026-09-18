@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app" class="shop-root hidden">
+  <div class="shop-panel">
+    <div class="shop-header">
+      <button id="backBtn" class="circle-btn" title="Back">&#10094;</button>
+      <div class="header-text">
+        <h1 id="shopTitle">WAGON SHOP</h1>
+        <p id="shopSubtitle">MOBILE TRADING CO.</p>
+      </div>
+      <button id="closeBtn" class="circle-btn" title="Close">&#10005;</button>
+    </div>
+
+    <div class="capacity-wrap" id="capacityWrap">
+      <div class="capacity-labels">
+        <span id="capacityLabel">WAGON CAPACITY</span>
+        <span id="capacityText">0 / 100</span>
+      </div>
+      <div class="stat-track">
+        <div id="capacityFill" class="stat-fill stat-good" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="section-divider"><span>&#10022;</span></div>
+
+    <div class="search-wrap" id="searchWrap">
+      <input id="searchInput" type="text" placeholder="Search goods..." maxlength="40" />
+    </div>
+
+    <div id="itemList" class="item-list"></div>
+
+    <div class="panel-footer">
+      <div class="cash-line"><span>CASH ON HAND</span><strong id="cashText">$0</strong></div>
+      <div class="hint-line" id="hintLine">Select goods to continue</div>
+    </div>
+  </div>
+
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <h2 id="modalTitle">CONFIRM</h2>
+      <div class="ink-divider"></div>
+      <div id="modalBody"></div>
+      <div class="modal-summary hidden" id="modalSummary"></div>
+      <div class="modal-actions">
+        <button id="modalCancel" class="wood-btn muted">CANCEL</button>
+        <button id="modalConfirm" class="wood-btn">CONFIRM</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toasts"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

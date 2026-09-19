@@ -236,6 +236,15 @@ RegisterServerEvent('phil_wagonshop:addStock', function(itemName, price, qty)
         return
     end
 
+    local Player = RSGCore.Functions.GetPlayer(src)
+    local hasItem = Player.Functions.GetItemByName(itemName)
+    if not hasItem or hasItem.amount < qty then
+        TriggerClientEvent('phil_wagonshop:notify', src, ('You don\'t have enough %s in your inventory.'):format(itemData.label or itemName), 'error')
+        return
+    end
+
+    Player.Functions.RemoveItem(itemName, qty)
+
     if not ShopStock[key] then
         ShopStock[key] = {}
     end

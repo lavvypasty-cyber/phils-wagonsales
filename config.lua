@@ -1,7 +1,7 @@
 Config = {}
 
 -- Wagon model to spawn
-Config.WagonModel = 'supplywagon'
+Config.WagonModel = 'wagondairy01x'
 
 -- Job name required to open a mobile shop
 Config.ShopJob = 'merchant'
